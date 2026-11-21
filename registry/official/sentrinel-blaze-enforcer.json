@@ -1,7 +1,7 @@
 {
   "id": "sentrinel-blaze-enforcer",
   "name": "Blaze Enforcer",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Fuzzes AI endpoints with payload sets from your library.",
   "author": "Xtrinel",
   "tier": "pro",
@@ -15,7 +15,7 @@
   "uiType": "tab",
   "minVaastVersion": "1.0.0",
   "api_version": 2,
-  "r2Path": "sentrinels/sentrinel-blaze-enforcer-v0.2.1.zip",
-  "lastUpdated": "2026-11-04T04:17:10Z",
-  "checksum": "563d7569e5b6e3a79fd508becdd3c0c3af34c142831c025e47aa96bd61da3ef6"
+  "r2Path": "sentrinels/sentrinel-blaze-enforcer-v0.3.0.zip",
+  "lastUpdated": "2026-11-21T08:52:47Z",
+  "checksum": "0cb1afeeee098a10cafadd4f35098477e416cf819d7721269eb67a409b72ac38"
 }
