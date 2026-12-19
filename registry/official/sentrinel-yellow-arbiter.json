@@ -1,7 +1,7 @@
 {
   "id": "sentrinel-yellow-arbiter",
   "name": "Yellow Arbiter",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Replays requests across privilege levels to find RBAC and scope bypass.",
   "author": "Xtrinel",
   "tier": "pro",
@@ -15,7 +15,7 @@
   "uiType": "tab",
   "minVaastVersion": "1.0.0",
   "api_version": 2,
-  "r2Path": "sentrinels/sentrinel-yellow-arbiter-v0.3.0.zip",
-  "lastUpdated": "2026-11-04T04:17:08Z",
-  "checksum": "0efc4a2ddc292c07e8ad20de92a545c2e37aed73ecd3cf22506662de163f8c56"
+  "r2Path": "sentrinels/sentrinel-yellow-arbiter-v0.3.1.zip",
+  "lastUpdated": "2026-12-19T02:32:33Z",
+  "checksum": "39ed41823565102f06c0ba9a64dbe8c2aba9d3efaae692b937d06e4e3cfb4a00"
 }
