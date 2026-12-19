@@ -1,7 +1,7 @@
 {
   "id": "sentrinel-crimson-hunter",
   "name": "Crimson Hunter",
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "Crawls web apps to discover AI-facing attack surfaces automatically.",
   "author": "Xtrinel",
   "tier": "pro",
@@ -16,7 +16,7 @@
   "minVaastVersion": "0.3.4",
   "api_version": 2,
   "permitted_hosts": [],
-  "r2Path": "sentrinels/sentrinel-crimson-hunter-v0.8.1.zip",
-  "lastUpdated": "2026-11-04T04:16:41Z",
-  "checksum": "751a7fa993745c6a256ab13f3a9b81ff1d58167f541b222930c94f7511abb8ec"
+  "r2Path": "sentrinels/sentrinel-crimson-hunter-v0.8.2.zip",
+  "lastUpdated": "2026-12-19T02:27:14Z",
+  "checksum": "54f0bda014d677901b83505e389dad26cb55689cb5ff2204fe8642d3b808cd31"
 }
