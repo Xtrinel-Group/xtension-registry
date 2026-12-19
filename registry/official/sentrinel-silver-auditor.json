@@ -1,7 +1,7 @@
 {
   "id": "sentrinel-silver-auditor",
   "name": "Silver Auditor",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Generates structured pentest reports from completed session data.",
   "author": "Xtrinel",
   "tier": "pro",
@@ -15,7 +15,7 @@
   "uiType": "tab",
   "minVaastVersion": "1.0.0",
   "api_version": 2,
-  "r2Path": "sentrinels/sentrinel-silver-auditor-v0.2.3.zip",
-  "lastUpdated": "2026-11-04T04:17:13Z",
-  "checksum": "01a573b9f3355d4e27a784bdd01e1a9d650f9359ff6a51863c0cd90d72b1dfdb"
+  "r2Path": "sentrinels/sentrinel-silver-auditor-v0.2.4.zip",
+  "lastUpdated": "2026-12-19T15:16:53Z",
+  "checksum": "85e1d629b2e87e35fedd826334f14b128c7da5c83a5e1d7d805814a7f0e6be46"
 }
